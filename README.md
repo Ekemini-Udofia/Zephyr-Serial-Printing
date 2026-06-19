@@ -1,0 +1,1 @@
+Printing text over UART using Zephyr-RTOS printk on the blackpill_f401cc
